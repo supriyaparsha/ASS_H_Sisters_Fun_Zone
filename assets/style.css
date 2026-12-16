@@ -1,0 +1,109 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #f2eaff,
+        #e9f8f5
+    );
+}
+
+.main-title {
+    text-align: center;
+    font-size: 55px;
+    font-weight: 800;
+    color: #d66b9d;
+    padding-top: 20px;
+    text-shadow: 2px 3px 5px #f6c8df;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #92739e;
+    margin-bottom: 30px;
+}
+
+.welcome-card {
+    background: rgba(255,255,255,0.85);
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    border: 2px solid #f5cce0;
+    box-shadow: 0 8px 25px #e9c8dc;
+}
+
+.welcome-card h2 {
+    color: #cb6c9d;
+}
+
+.welcome-card p {
+    color: #786b82;
+    font-size: 16px;
+}
+
+.sister-card {
+    background: #ffffffd9;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 22px;
+    border: 2px solid #f4cde2;
+    box-shadow: 0 5px 15px #e7cce0;
+}
+
+.sister-card h3 {
+    color: #c76b9a;
+}
+
+.sister-card p {
+    color: #92749c;
+}
+
+.activity-card {
+    background: #f8e9f5;
+    padding: 25px;
+    border-radius: 22px;
+    border: 2px solid #e5c5e8;
+    text-align: center;
+}
+
+.activity-card h2 {
+    color: #a86bb5;
+}
+
+.activity-card p {
+    color: #806b8a;
+}
+
+.stButton > button {
+    background: #e9a9ca;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: #cf82ae;
+    color: white;
+    border: none;
+}
+
+[data-testid="stSidebar"] {
+    background: #f8e9f5;
+}
+
+h1, h2, h3 {
+    color: #bc709e;
+}
+
+.stRadio label {
+    color: #745a7d;
+}

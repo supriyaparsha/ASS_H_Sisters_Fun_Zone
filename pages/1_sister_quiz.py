@@ -38,7 +38,11 @@ st.markdown(
 )
 
 st.markdown(
-    '<div class="subtitle">Let's see who knows everyone best! 💗</div>',
+    """
+    <div class="subtitle">
+        Let's see who knows everyone best! 💗
+    </div>
+    """,
     unsafe_allow_html=True
 )
 
